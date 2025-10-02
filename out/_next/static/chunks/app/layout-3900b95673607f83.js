@@ -1,0 +1,9 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[185],{21595:function(e,t,r){Promise.resolve().then(r.t.bind(r,58877,23)),Promise.resolve().then(r.bind(r,94742)),Promise.resolve().then(r.t.bind(r,73247,23))},94742:function(e,t,r){"use strict";r.r(t),r.d(t,{FestivalProvider:function(){return i},useFestival:function(){return u}});var n=r(57437),o=r(2265);let s=(0,o.createContext)(void 0);function i(e){let{children:t}=e,[r,i]=(0,o.useState)(!1);return(0,n.jsx)(s.Provider,{value:{festivalMode:r,toggleFestivalMode:()=>{i(e=>!e)}},children:t})}function u(){let e=(0,o.useContext)(s);if(void 0===e)throw Error("useFestival must be used within a FestivalProvider");return e}},58877:function(){},73247:function(e){e.exports={style:{fontFamily:"'__Inter_f367f3', '__Inter_Fallback_f367f3'",fontStyle:"normal"},className:"__className_f367f3"}},30622:function(e,t,r){"use strict";/**
+ * @license React
+ * react-jsx-runtime.production.min.js
+ *
+ * Copyright (c) Meta Platforms, Inc. and affiliates.
+ *
+ * This source code is licensed under the MIT license found in the
+ * LICENSE file in the root directory of this source tree.
+ */var n=r(2265),o=Symbol.for("react.element"),s=Symbol.for("react.fragment"),i=Object.prototype.hasOwnProperty,u=n.__SECRET_INTERNALS_DO_NOT_USE_OR_YOU_WILL_BE_FIRED.ReactCurrentOwner,f={key:!0,ref:!0,__self:!0,__source:!0};function l(e,t,r){var n,s={},l=null,a=null;for(n in void 0!==r&&(l=""+r),void 0!==t.key&&(l=""+t.key),void 0!==t.ref&&(a=t.ref),t)i.call(t,n)&&!f.hasOwnProperty(n)&&(s[n]=t[n]);if(e&&e.defaultProps)for(n in t=e.defaultProps)void 0===s[n]&&(s[n]=t[n]);return{$$typeof:o,type:e,key:l,ref:a,props:s,_owner:u.current}}t.Fragment=s,t.jsx=l,t.jsxs=l},57437:function(e,t,r){"use strict";e.exports=r(30622)}},function(e){e.O(0,[971,864,744],function(){return e(e.s=21595)}),_N_E=e.O()}]);
